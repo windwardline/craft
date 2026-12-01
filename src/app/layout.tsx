@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://craft.windwardline.com"),
   title: "Loft — Windward Line",
   description:
-    "Interaction studies, lofted before they run. The working floor of a one-person software company.",
+    "Interaction studies, lofted before they run. The working floor of an independent software design and engineering practice.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
