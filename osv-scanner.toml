@@ -7,7 +7,7 @@
 # again and the decision is made a second time, on that day's facts. Same
 # policy as the fleet's other accepted advisories.
 #
-# No entries today. braces (GHSA-vfj7-8cjw-p6xm) was accepted here on
+# braces (GHSA-vfj7-8cjw-p6xm) was accepted here on
 # 2026-10-09 and removed on 2026-11-09, its expiry date, because OSV withdrew
 # the advisory on 2026-10-23.
 #
@@ -31,3 +31,8 @@
 # the Lighthouse gate is actually wired (#28); the advisories come back with it,
 # and the decision gets made then with the gate's value on the other side of the
 # scale, which is the only time that trade can honestly be weighed.
+
+[[IgnoredVulns]]
+id = "GHSA-p9q2-3w37-w9wr"
+ignoreUntil = 2027-01-02
+reason = "minimatch 11.0.25 fixes it, but was published 2026-12-25T21:29Z and the fleet's 7-day soak holds it until 2027-01-01T21:29Z; every older 11.x is affected. devDependency only (typescript-eslint -> @typescript-eslint/typescript-estree), so it reads this repository's own lint globs and none of it ships in the production build. Medium severity (CVSS 5.9). Expires 2027-01-02, after the soak clears, so the fleet OSV sweeper's run that day opens the lockfile PR."
