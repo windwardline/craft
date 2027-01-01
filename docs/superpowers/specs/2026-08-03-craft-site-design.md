@@ -1,5 +1,5 @@
 # craft.windwardline.com — design spec (Gate 1)
-**Michael Peacock · Windward Line · 2026-08-03 · Status: awaiting Gate 1 approval — no code until then**
+**Windward Line · 2026-08-03 · Status: awaiting Gate 1 approval — no code until then**
 
 ## 1 · The job
 

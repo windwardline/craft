@@ -57,6 +57,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               michaelpeacock.dev
             </a>
           </p>
+          <a
+            href="mailto:help@windwardline.com?subject=%5BLoft%5D%20Help"
+            className="mt-1 inline-flex min-h-11 items-center font-mono text-[13px] text-chalk-soft transition-colors hover:text-chalk"
+          >
+            Questions? Write to us
+          </a>
         </footer>
       </body>
     </html>
